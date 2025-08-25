@@ -1,0 +1,14 @@
+{
+  "name": "squirrel-ipc-bridge",
+  "version": "0.1.0",
+  "description": "File-based IPC bridge for Squirrel <-> Node",
+  "main": "ipc-bridge.js",
+  "bin": {
+    "ipc-bridge": "ipc-bridge.js"
+  },
+  "scripts": {
+    "start": "node ipc-bridge.js"
+  },
+  "author": "Shaclow",
+  "license": "MIT"
+}
